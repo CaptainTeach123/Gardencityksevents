@@ -10,7 +10,7 @@
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 69
+   "count": 67
   },
   "gccc": {
    "name": "Garden City Community College",
@@ -20,39 +20,6 @@
   }
  },
  "events": [
-  {
-   "source": "gca",
-   "title": "Blushing Artiste - Nov 27th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-11-27T19:00",
-   "end": "2026-11-27T21:30",
-   "url": "https://gardencityarts.org/upcoming-events/blushing-nov-17th",
-   "tags": [
-    "Adult Classes",
-    "painting class",
-    "adult class",
-    "paint",
-    "girls night out"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Acrylic Pour Junior - Nov 28th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-11-28T10:00",
-   "end": "2026-11-28T11:30",
-   "url": "https://gardencityarts.org/upcoming-events/acrylic-pour-junior",
-   "tags": [
-    "Adult Classes",
-    "Family Classes",
-    "painting class",
-    "adult class",
-    "paint",
-    "family class"
-   ]
-  },
   {
    "source": "library",
    "title": "Holiday Movie Mania",
