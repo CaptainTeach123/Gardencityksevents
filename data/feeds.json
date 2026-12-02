@@ -4,7 +4,7 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 56
+   "count": 53
   },
   "gca": {
    "name": "Garden City Arts",
@@ -16,57 +16,10 @@
    "name": "Garden City Community College",
    "url": "https://www.gcccks.edu/events/",
    "ok": true,
-   "count": 6
+   "count": 5
   }
  },
  "events": [
-  {
-   "source": "gccc",
-   "title": "Campus Closed 11/21-11/29 for Thanksgiving Break",
-   "desc": "",
-   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
-   "url": "https://www.gcccks.edu/events/2026/campus-closed-thanksgiving-break.html",
-   "tags": [],
-   "start": "2026-11-29T23:59",
-   "end": "2026-11-30T01:59",
-   "open": true
-  },
-  {
-   "source": "library",
-   "title": "You and Me Sensory",
-   "desc": "hands-on, sensory-based play for little learners",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-01T10:00",
-   "end": "2026-12-01T10:30",
-   "url": "https://finneylibrary.org/event/you-and-me-sensory-2/2026-12-01/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Movie Mania",
-   "desc": "family-friendly movies with the first bag of popcorn on us",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-01T16:30",
-   "end": "2026-12-01T18:30",
-   "url": "https://finneylibrary.org/event/movie-mania-10/2026-12-01/",
-   "tags": [
-    "Family Event"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Adult Craft Night",
-   "desc": "A different craft will be provided each month, or you can bring your own project from home. Age 18+",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-01T18:30",
-   "end": "2026-12-01T19:30",
-   "url": "https://finneylibrary.org/event/adult-craft-night/2026-12-01/",
-   "tags": [
-    "Adult"
-   ]
-  },
   {
    "source": "library",
    "title": "Tiny Tots",
