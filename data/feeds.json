@@ -4,98 +4,22 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 50
+   "count": 46
   },
   "gca": {
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 65
+   "count": 64
   },
   "gccc": {
    "name": "Garden City Community College",
    "url": "https://www.gcccks.edu/events/",
    "ok": true,
-   "count": 5
+   "count": 4
   }
  },
  "events": [
-  {
-   "source": "gccc",
-   "title": "Garden City Community College and Kansas State University Signing Ceremony",
-   "desc": "",
-   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
-   "url": "https://www.gcccks.edu/events/2026/gccc-kstate-signing-ceremony.html",
-   "tags": [],
-   "start": "2026-12-02T15:00",
-   "end": "2026-12-02T17:00",
-   "open": true
-  },
-  {
-   "source": "library",
-   "title": "Tiny Tots",
-   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-03T10:30",
-   "end": "2026-12-03T11:00",
-   "url": "https://finneylibrary.org/event/tiny-tots-2/2026-12-03/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Drawn Together",
-   "desc": "Learn the process for making art and the different forms it takes.",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-03T16:30",
-   "end": "2026-12-03T17:00",
-   "url": "https://finneylibrary.org/event/drawn-together/2026-12-03/",
-   "tags": [
-    "Children"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Canvas+Paint - Nov 19th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-03T18:00",
-   "end": "2026-12-03T20:00",
-   "url": "https://gardencityarts.org/upcoming-events/canvas-paint-nov-19th-bbwah",
-   "tags": [
-    "Adult Classes",
-    "Family Classes",
-    "painting class",
-    "adult class",
-    "paint",
-    "family class"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Dungeons & Dragons Junior",
-   "desc": "A trial run for a program that offers basic and beginner guidance for the popular role-playing game. ages 6-17",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-03T18:00",
-   "end": "2026-12-03T19:00",
-   "url": "https://finneylibrary.org/event/dungeons-dragons-junior-trial-run/2026-12-03/",
-   "tags": [
-    "Tweens/Teens"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "T.A.L.C",
-   "desc": "This is a teen group of volunteers that help the library with any and all aspects of Library Programming. This group meets the 4th Thursday of every month at 6pm. Ages 10-17! Contact the library for more details",
-   "location": "Finnup/Hutchison Rooms, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-03T18:00",
-   "end": "2026-12-03T19:00",
-   "url": "https://finneylibrary.org/event/t-a-l-c-8/2026-12-03/",
-   "tags": [
-    "Tweens/Teens"
-   ]
-  },
   {
    "source": "library",
    "title": "Wee Readers",
