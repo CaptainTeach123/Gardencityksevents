@@ -4,13 +4,13 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 46
+   "count": 42
   },
   "gca": {
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 64
+   "count": 63
   },
   "gccc": {
    "name": "Garden City Community College",
@@ -20,73 +20,6 @@
   }
  },
  "events": [
-  {
-   "source": "library",
-   "title": "Wee Readers",
-   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-04T10:30",
-   "end": "2026-12-04T11:00",
-   "url": "https://finneylibrary.org/event/wee-readers-22/2026-12-04/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Wee Readers",
-   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-04T14:00",
-   "end": "2026-12-04T14:30",
-   "url": "https://finneylibrary.org/event/wee-readers-21/2026-12-04/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Letters to Santa",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-04T16:00",
-   "end": "2026-12-04T19:00",
-   "url": "https://gardencityarts.org/upcoming-events/letters-to-santa-taz99",
-   "tags": [
-    "Adult Classes",
-    "Children's Classes",
-    "Family Classes",
-    "free classes",
-    "adult",
-    "open studio",
-    "hobby",
-    "socialize"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Game Night",
-   "desc": "drop in and play with any of our board, video, or card games",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-04T16:30",
-   "end": "2026-12-04T17:30",
-   "url": "https://finneylibrary.org/event/game-night-10/2026-12-04/",
-   "tags": [
-    "Family Event"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Library Master",
-   "desc": "Complete tasks, earn points & climb the leaderboard for your chance to become the ultimate Library Master!",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-04T18:00",
-   "end": "2026-12-04T19:00",
-   "url": "https://finneylibrary.org/event/library-master/2026-12-04/",
-   "tags": [
-    "Tweens/Teens"
-   ]
-  },
   {
    "source": "gca",
    "title": "Drop-BY Art Saturday - Dec 5th",
