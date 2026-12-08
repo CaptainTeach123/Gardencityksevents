@@ -25,31 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:events-2026-christmas-choral-vespers-concert-html-202612061430@gardenci
- tyksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261206T143000
-DTEND;TZID=America/Chicago:20261206T163000
-SUMMARY:Christmas Choral Vespers Concert
-DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
- w.gcccks.edu/events/2026/christmas-choral-vespers-concert.html
-LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
-GEO:37.97008;-100.84966
-URL:https://www.gcccks.edu/events/2026/christmas-choral-vespers-concert.htm
- l
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-artfull-dec-2026-202612081000@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T100000
-DTEND;TZID=America/Chicago:20261208T113000
-SUMMARY:ArtFULL Mornings - Dec 8th
-DESCRIPTION:https://gardencityarts.org/upcoming-events/artfull-dec-2026
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/artfull-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:event-you-and-me-sensory-2-2026-12-08-202612081000@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261208T100000
@@ -292,6 +267,18 @@ LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS
  67846
 GEO:37.97057;-100.86578
 URL:https://finneylibrary.org/event/kitchen-fun-3/2026-12-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:events-2026-tuba-christmas-html-202612121400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20261212T140000
+DTEND;TZID=America/Chicago:20261212T160000
+SUMMARY:Tuba Christmas 2026
+DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
+ w.gcccks.edu/events/2026/tuba-christmas.html
+LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
+GEO:37.97008;-100.84966
+URL:https://www.gcccks.edu/events/2026/tuba-christmas.html
 END:VEVENT
 BEGIN:VEVENT
 UID:event-dungeons-dragons-2026-12-12-202612121630@gardencityksevents
@@ -1284,5 +1271,19 @@ DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
 LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
 GEO:37.97008;-100.84966
 URL:https://www.gcccks.edu/events/2027/bustercon-event.html
+END:VEVENT
+BEGIN:VEVENT
+UID:events-2027-stem-for-all-teacher-summit-2027-html-202706090800@gardenci
+ tyksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270609T080000
+DTEND;TZID=America/Chicago:20270609T100000
+SUMMARY:STEM for All Teacher Summit
+DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
+ w.gcccks.edu/events/2027/stem-for-all-teacher-summit-2027.html
+LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
+GEO:37.97008;-100.84966
+URL:https://www.gcccks.edu/events/2027/stem-for-all-teacher-summit-2027.htm
+ l
 END:VEVENT
 END:VCALENDAR

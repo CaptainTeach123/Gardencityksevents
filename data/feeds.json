@@ -10,47 +10,16 @@
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   "gccc": {
    "name": "Garden City Community College",
    "url": "https://www.gcccks.edu/events/",
    "ok": true,
-   "count": 4
+   "count": 5
   }
  },
  "events": [
-  {
-   "source": "gccc",
-   "title": "Christmas Choral Vespers Concert",
-   "desc": "",
-   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
-   "url": "https://www.gcccks.edu/events/2026/christmas-choral-vespers-concert.html",
-   "tags": [],
-   "start": "2026-12-06T14:30",
-   "end": "2026-12-06T16:30",
-   "open": true
-  },
-  {
-   "source": "gca",
-   "title": "ArtFULL Mornings - Dec 8th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-08T10:00",
-   "end": "2026-12-08T11:30",
-   "url": "https://gardencityarts.org/upcoming-events/artfull-dec-2026",
-   "tags": [
-    "Adult Classes",
-    "Children's Classes",
-    "Family Classes",
-    "free classes",
-    "adult",
-    "socialize",
-    "writing",
-    "writer",
-    "literary"
-   ]
-  },
   {
    "source": "library",
    "title": "You and Me Sensory",
@@ -311,6 +280,17 @@
     "Children",
     "Tweens/Teens"
    ]
+  },
+  {
+   "source": "gccc",
+   "title": "Tuba Christmas 2026",
+   "desc": "",
+   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
+   "url": "https://www.gcccks.edu/events/2026/tuba-christmas.html",
+   "tags": [],
+   "start": "2026-12-12T14:00",
+   "end": "2026-12-12T16:00",
+   "open": true
   },
   {
    "source": "library",
@@ -1512,6 +1492,17 @@
    "tags": [],
    "start": "2027-02-27T10:00",
    "end": "2027-02-27T12:00",
+   "open": true
+  },
+  {
+   "source": "gccc",
+   "title": "STEM for All Teacher Summit",
+   "desc": "",
+   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
+   "url": "https://www.gcccks.edu/events/2027/stem-for-all-teacher-summit-2027.html",
+   "tags": [],
+   "start": "2027-06-09T08:00",
+   "end": "2027-06-09T10:00",
    "open": true
   }
  ]
