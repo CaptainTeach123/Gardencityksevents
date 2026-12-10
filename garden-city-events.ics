@@ -25,43 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event-you-and-me-sensory-2-2026-12-08-202612081000@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T100000
-DTEND;TZID=America/Chicago:20261208T103000
-SUMMARY:You and Me Sensory
-DESCRIPTION:hands-on\, sensory-based play for little learners\n\nhttps://fi
- nneylibrary.org/event/you-and-me-sensory-2/2026-12-08/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/you-and-me-sensory-2/2026-12-08/
-END:VEVENT
-BEGIN:VEVENT
-UID:event-movie-mania-10-2026-12-08-202612081630@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T163000
-DTEND;TZID=America/Chicago:20261208T183000
-SUMMARY:Movie Mania
-DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
- ttps://finneylibrary.org/event/movie-mania-10/2026-12-08/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/movie-mania-10/2026-12-08/
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-mini-me-dec-8th-202612081800@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T180000
-DTEND;TZID=America/Chicago:20261208T190000
-SUMMARY:Christmas Mini & Me
-DESCRIPTION:https://gardencityarts.org/upcoming-events/mini-me-dec-8th
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/mini-me-dec-8th
-END:VEVENT
-BEGIN:VEVENT
 UID:events-2026-fill-a-ford-toy-drive-html-202612081800@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261208T180000
@@ -86,20 +49,6 @@ LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
 GEO:37.97008;-100.84966
 URL:https://www.gcccks.edu/events/2026/mercer-gallery-art-recception-gchs.h
  tml
-END:VEVENT
-BEGIN:VEVENT
-UID:event-adult-craft-night-2026-12-08-202612081830@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T183000
-DTEND;TZID=America/Chicago:20261208T193000
-SUMMARY:Adult Craft Night
-DESCRIPTION:A different craft will be provided each month\, or you can brin
- g your own project from home. Age 18+\n\nhttps://finneylibrary.org/event/a
- dult-craft-night/2026-12-08/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/adult-craft-night/2026-12-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:event-tiny-tots-2-2026-12-09-202612091030@gardencityksevents

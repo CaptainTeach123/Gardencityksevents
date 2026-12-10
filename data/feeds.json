@@ -4,13 +4,13 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 38
+   "count": 35
   },
   "gca": {
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 60
+   "count": 59
   },
   "gccc": {
    "name": "Garden City Community College",
@@ -20,48 +20,6 @@
   }
  },
  "events": [
-  {
-   "source": "library",
-   "title": "You and Me Sensory",
-   "desc": "hands-on, sensory-based play for little learners",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-08T10:00",
-   "end": "2026-12-08T10:30",
-   "url": "https://finneylibrary.org/event/you-and-me-sensory-2/2026-12-08/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Movie Mania",
-   "desc": "family-friendly movies with the first bag of popcorn on us",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-08T16:30",
-   "end": "2026-12-08T18:30",
-   "url": "https://finneylibrary.org/event/movie-mania-10/2026-12-08/",
-   "tags": [
-    "Family Event"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Christmas Mini & Me",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-08T18:00",
-   "end": "2026-12-08T19:00",
-   "url": "https://gardencityarts.org/upcoming-events/mini-me-dec-8th",
-   "tags": [
-    "Children's Classes",
-    "Family Classes",
-    "painting class",
-    "adult class",
-    "paint",
-    "family class",
-    "kids"
-   ]
-  },
   {
    "source": "gccc",
    "title": "Fill a Ford Toy Drive | 8 AM - 6 PM",
@@ -82,18 +40,6 @@
    "tags": [],
    "start": "2026-12-08T18:00",
    "end": "2026-12-08T19:00"
-  },
-  {
-   "source": "library",
-   "title": "Adult Craft Night",
-   "desc": "A different craft will be provided each month, or you can bring your own project from home. Age 18+",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-08T18:30",
-   "end": "2026-12-08T19:30",
-   "url": "https://finneylibrary.org/event/adult-craft-night/2026-12-08/",
-   "tags": [
-    "Adult"
-   ]
   },
   {
    "source": "library",
