@@ -25,84 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:events-2026-fill-a-ford-toy-drive-html-202612081800@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T180000
-DTEND;TZID=America/Chicago:20261208T200000
-SUMMARY:Fill a Ford Toy Drive | 8 AM - 6 PM
-DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
- w.gcccks.edu/events/2026/fill-a-ford-toy-drive.html
-LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
-GEO:37.97008;-100.84966
-URL:https://www.gcccks.edu/events/2026/fill-a-ford-toy-drive.html
-END:VEVENT
-BEGIN:VEVENT
-UID:events-2026-mercer-gallery-art-recception-gchs-html-202612081800@garden
- cityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261208T180000
-DTEND;TZID=America/Chicago:20261208T190000
-SUMMARY:Mercer Gallery Artist Reception | GCHS Students
-DESCRIPTION:https://www.gcccks.edu/events/2026/mercer-gallery-art-recceptio
- n-gchs.html
-LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
-GEO:37.97008;-100.84966
-URL:https://www.gcccks.edu/events/2026/mercer-gallery-art-recception-gchs.h
- tml
-END:VEVENT
-BEGIN:VEVENT
-UID:event-tiny-tots-2-2026-12-09-202612091030@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261209T103000
-DTEND;TZID=America/Chicago:20261209T110000
-SUMMARY:Tiny Tots
-DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
- es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2026-12-09/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/tiny-tots-2/2026-12-09/
-END:VEVENT
-BEGIN:VEVENT
-UID:event-club-read-2-2026-12-09-202612091300@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261209T130000
-DTEND;TZID=America/Chicago:20261209T140000
-SUMMARY:Club Read
-DESCRIPTION:A read aloud book club\n\nhttps://finneylibrary.org/event/club-
- read-2/2026-12-09/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/club-read-2/2026-12-09/
-END:VEVENT
-BEGIN:VEVENT
-UID:event-pokemon-club-2-2026-12-09-202612091630@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261209T163000
-DTEND;TZID=America/Chicago:20261209T170000
-SUMMARY:Pokémon Club
-DESCRIPTION:Pokémon Club is for casual fans and avid fanatics of the games
- \, cards\, and show! From crafts\, activities based around the theme\, wat
- ch parties\, and gaming days\, the Pokémon club has something to offer ev
- ery fan!\n\nhttps://finneylibrary.org/event/pokemon-club-2/2026-12-09/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/pokemon-club-2/2026-12-09/
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-art-sprouts-dec-10th-202612100930@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261210T093000
-DTEND;TZID=America/Chicago:20261210T103000
-SUMMARY:Art Sprouts - Dec
-DESCRIPTION:https://gardencityarts.org/upcoming-events/art-sprouts-dec-10th
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/art-sprouts-dec-10th
-END:VEVENT
-BEGIN:VEVENT
 UID:event-tiny-tots-2-2026-12-10-202612101030@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261210T103000
@@ -127,19 +49,6 @@ LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS
  67846
 GEO:37.97057;-100.86578
 URL:https://finneylibrary.org/event/drawn-together/2026-12-10/
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-canvas-paint-dec-10-2026-202612101800@gardencityksevent
- s
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261210T180000
-DTEND;TZID=America/Chicago:20261210T200000
-SUMMARY:Canvas+Paint - Dec 10th
-DESCRIPTION:https://gardencityarts.org/upcoming-events/canvas-paint-dec-10-
- 2026
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/canvas-paint-dec-10-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:event-genealogy-night-2026-12-10-202612101800@gardencityksevents

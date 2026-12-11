@@ -4,98 +4,22 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 35
+   "count": 32
   },
   "gca": {
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 59
+   "count": 57
   },
   "gccc": {
    "name": "Garden City Community College",
    "url": "https://www.gcccks.edu/events/",
    "ok": true,
-   "count": 5
+   "count": 3
   }
  },
  "events": [
-  {
-   "source": "gccc",
-   "title": "Fill a Ford Toy Drive | 8 AM - 6 PM",
-   "desc": "",
-   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
-   "url": "https://www.gcccks.edu/events/2026/fill-a-ford-toy-drive.html",
-   "tags": [],
-   "start": "2026-12-08T18:00",
-   "end": "2026-12-08T20:00",
-   "open": true
-  },
-  {
-   "source": "gccc",
-   "title": "Mercer Gallery Artist Reception | GCHS Students",
-   "desc": "",
-   "location": "Garden City Community College, 801 Campus Dr, Garden City, KS",
-   "url": "https://www.gcccks.edu/events/2026/mercer-gallery-art-recception-gchs.html",
-   "tags": [],
-   "start": "2026-12-08T18:00",
-   "end": "2026-12-08T19:00"
-  },
-  {
-   "source": "library",
-   "title": "Tiny Tots",
-   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-09T10:30",
-   "end": "2026-12-09T11:00",
-   "url": "https://finneylibrary.org/event/tiny-tots-2/2026-12-09/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Club Read",
-   "desc": "A read aloud book club",
-   "location": "Kansas Room, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-09T13:00",
-   "end": "2026-12-09T14:00",
-   "url": "https://finneylibrary.org/event/club-read-2/2026-12-09/",
-   "tags": [
-    "Adult"
-   ]
-  },
-  {
-   "source": "library",
-   "title": "Pokémon Club",
-   "desc": "Pokémon Club is for casual fans and avid fanatics of the games, cards, and show! From crafts, activities based around the theme, watch parties, and gaming days, the Pokémon club has something to offer every fan!",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-09T16:30",
-   "end": "2026-12-09T17:00",
-   "url": "https://finneylibrary.org/event/pokemon-club-2/2026-12-09/",
-   "tags": [
-    "Children"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Art Sprouts - Dec",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-10T09:30",
-   "end": "2026-12-10T10:30",
-   "url": "https://gardencityarts.org/upcoming-events/art-sprouts-dec-10th",
-   "tags": [
-    "Children's Classes",
-    "Family Classes",
-    "free classes",
-    "family",
-    "free",
-    "pre-k",
-    "process art",
-    "creative play"
-   ]
-  },
   {
    "source": "library",
    "title": "Tiny Tots",
@@ -118,23 +42,6 @@
    "url": "https://finneylibrary.org/event/drawn-together/2026-12-10/",
    "tags": [
     "Children"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Canvas+Paint - Dec 10th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-10T18:00",
-   "end": "2026-12-10T20:00",
-   "url": "https://gardencityarts.org/upcoming-events/canvas-paint-dec-10-2026",
-   "tags": [
-    "Adult Classes",
-    "Family Classes",
-    "painting class",
-    "adult class",
-    "paint",
-    "family class"
    ]
   },
   {
