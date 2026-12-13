@@ -4,13 +4,13 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   "gca": {
    "name": "Garden City Arts",
    "url": "https://gardencityarts.org/upcoming-events",
    "ok": true,
-   "count": 56
+   "count": 54
   },
   "gccc": {
    "name": "Garden City Community College",
@@ -20,55 +20,6 @@
   }
  },
  "events": [
-  {
-   "source": "library",
-   "title": "Wee Readers",
-   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-11T10:30",
-   "end": "2026-12-11T11:00",
-   "url": "https://finneylibrary.org/event/wee-readers-22/2026-12-11/",
-   "tags": [
-    "Babies/Toddlers"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Writers Meetup - Dec 12th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-12T10:00",
-   "end": "2026-12-12T11:30",
-   "url": "https://gardencityarts.org/upcoming-events/writers-meetup-dec-12th",
-   "tags": [
-    "Adult Classes",
-    "Children's Classes",
-    "Family Classes",
-    "free classes",
-    "adult",
-    "socialize",
-    "writing",
-    "writer",
-    "literary"
-   ]
-  },
-  {
-   "source": "gca",
-   "title": "Handbound Leather Journals - Dec 12th",
-   "desc": "",
-   "location": "Garden City Arts, 318 N Main St, Garden City, KS",
-   "start": "2026-12-12T13:00",
-   "end": "2026-12-12T16:00",
-   "url": "https://gardencityarts.org/upcoming-events/handbound-leather",
-   "tags": [
-    "Adult Classes",
-    "Family Classes",
-    "painting class",
-    "adult class",
-    "paint",
-    "family class"
-   ]
-  },
   {
    "source": "library",
    "title": "Kitchen Fun Co-Op",

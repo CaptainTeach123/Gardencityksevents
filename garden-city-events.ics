@@ -25,43 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event-wee-readers-22-2026-12-11-202612111030@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261211T103000
-DTEND;TZID=America/Chicago:20261211T110000
-SUMMARY:Wee Readers
-DESCRIPTION:themed storytime with crafts and activities\, now with morning 
- and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
- 5\n\nhttps://finneylibrary.org/event/wee-readers-22/2026-12-11/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/wee-readers-22/2026-12-11/
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-writers-meetup-dec-12th-202612121000@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261212T100000
-DTEND;TZID=America/Chicago:20261212T113000
-SUMMARY:Writers Meetup - Dec 12th
-DESCRIPTION:https://gardencityarts.org/upcoming-events/writers-meetup-dec-1
- 2th
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/writers-meetup-dec-12th
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-handbound-leather-202612121300@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261212T130000
-DTEND;TZID=America/Chicago:20261212T160000
-SUMMARY:Handbound Leather Journals - Dec 12th
-DESCRIPTION:https://gardencityarts.org/upcoming-events/handbound-leather
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/handbound-leather
-END:VEVENT
-BEGIN:VEVENT
 UID:event-kitchen-fun-3-2026-12-12-202612121300@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261212T130000
