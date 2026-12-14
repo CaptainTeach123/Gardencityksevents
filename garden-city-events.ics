@@ -25,21 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event-kitchen-fun-3-2026-12-12-202612121300@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261212T130000
-DTEND;TZID=America/Chicago:20261212T160000
-SUMMARY:Kitchen Fun Co-Op
-DESCRIPTION:A special Kitchen Fun where kids and families work together to 
- prepare 3 delicious home made soups. Learn new cooking skills\, enjoy time
-  together and share a warm\, tasty meal. Ages 6-17.\n\nhttps://finneylibra
- ry.org/event/kitchen-fun-3/2026-12-12/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/kitchen-fun-3/2026-12-12/
-END:VEVENT
-BEGIN:VEVENT
 UID:events-2026-tuba-christmas-html-202612121400@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261212T140000
@@ -50,20 +35,6 @@ DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
 LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
 GEO:37.97008;-100.84966
 URL:https://www.gcccks.edu/events/2026/tuba-christmas.html
-END:VEVENT
-BEGIN:VEVENT
-UID:event-dungeons-dragons-2026-12-12-202612121630@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261212T163000
-DTEND;TZID=America/Chicago:20261212T193000
-SUMMARY:Dungeons & Dragons
-DESCRIPTION:one-shot campaigns with available characters or character sheet
- s to make your own. ages 18+\n\nhttps://finneylibrary.org/event/dungeons-d
- ragons/2026-12-12/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/dungeons-dragons/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:event-sunday-fun-day-2-2026-12-13-202612131430@gardencityksevents

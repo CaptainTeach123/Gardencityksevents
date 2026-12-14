@@ -4,7 +4,7 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 28
+   "count": 26
   },
   "gca": {
    "name": "Garden City Arts",
@@ -21,19 +21,6 @@
  },
  "events": [
   {
-   "source": "library",
-   "title": "Kitchen Fun Co-Op",
-   "desc": "A special Kitchen Fun where kids and families work together to prepare 3 delicious home made soups. Learn new cooking skills, enjoy time together and share a warm, tasty meal. Ages 6-17.",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-12T13:00",
-   "end": "2026-12-12T16:00",
-   "url": "https://finneylibrary.org/event/kitchen-fun-3/2026-12-12/",
-   "tags": [
-    "Children",
-    "Tweens/Teens"
-   ]
-  },
-  {
    "source": "gccc",
    "title": "Tuba Christmas 2026",
    "desc": "",
@@ -43,18 +30,6 @@
    "start": "2026-12-12T14:00",
    "end": "2026-12-12T16:00",
    "open": true
-  },
-  {
-   "source": "library",
-   "title": "Dungeons & Dragons",
-   "desc": "one-shot campaigns with available characters or character sheets to make your own. ages 18+",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-12T16:30",
-   "end": "2026-12-12T19:30",
-   "url": "https://finneylibrary.org/event/dungeons-dragons/2026-12-12/",
-   "tags": [
-    "Adult"
-   ]
   },
   {
    "source": "library",
