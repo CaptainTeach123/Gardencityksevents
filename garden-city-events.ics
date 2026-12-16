@@ -51,17 +51,6 @@ GEO:37.97057;-100.86578
 URL:https://finneylibrary.org/event/movie-mania-10/2026-12-15/
 END:VEVENT
 BEGIN:VEVENT
-UID:upcoming-events-mini-cp-dec-2026-202612151800@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261215T180000
-DTEND;TZID=America/Chicago:20261215T193000
-SUMMARY:Mini Canvas+Paint - Dec 15th
-DESCRIPTION:https://gardencityarts.org/upcoming-events/mini-cp-dec-2026
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/mini-cp-dec-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:event-adult-craft-night-2026-12-15-202612151830@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261215T183000
@@ -575,6 +564,20 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/studios-squad-jan-20
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/studios-squad-jan-20
+END:VEVENT
+BEGIN:VEVENT
+UID:events-2027-mlk-day-speaker-carlotta-walls-lanier-html-202701201930@gar
+ dencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270120T193000
+DTEND;TZID=America/Chicago:20270120T213000
+SUMMARY:MLK Day Speaker | Carlotta Walls LaNier
+DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
+ w.gcccks.edu/events/2027/mlk-day-speaker-carlotta-walls-lanier.html
+LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
+GEO:37.97008;-100.84966
+URL:https://www.gcccks.edu/events/2027/mlk-day-speaker-carlotta-walls-lanie
+ r.html
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-maker-meetup-jan-22-202701221545@gardencityksevents
