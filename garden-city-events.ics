@@ -25,69 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:upcoming-events-drop-by-dec-19th-202612191000@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261219T100000
-DTEND;TZID=America/Chicago:20261219T170000
-SUMMARY:Drop-BY Art Saturday - Dec 19th
-DESCRIPTION:https://gardencityarts.org/upcoming-events/drop-by-dec-19th
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/drop-by-dec-19th
-END:VEVENT
-BEGIN:VEVENT
-UID:event-santa-story-time-2-202612191000@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261219T100000
-DTEND;TZID=America/Chicago:20261219T120000
-SUMMARY:Santa Story Time
-DESCRIPTION:Join us for a story and a picture with Santa Claus! All Ages\n\
- nhttps://finneylibrary.org/event/santa-story-time-2/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/santa-story-time-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-annual-member-2026-202612191500@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261219T150000
-DTEND;TZID=America/Chicago:20261219T170000
-SUMMARY:Closing Reception - Annual Member Showcase
-DESCRIPTION:https://gardencityarts.org/upcoming-events/annual-member-2026
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/annual-member-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:event-patron-holiday-party-202612191500@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261219T150000
-DTEND;TZID=America/Chicago:20261219T180000
-SUMMARY:Patron Holiday Party
-DESCRIPTION:Join us after Santa Storytime for a magical Holiday Party fille
- d with laughter\, fun and unforgettable moments. All Ages\n\nhttps://finne
- ylibrary.org/event/patron-holiday-party/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/patron-holiday-party/
-END:VEVENT
-BEGIN:VEVENT
-UID:event-dungeons-dragons-2026-12-19-202612191630@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261219T163000
-DTEND;TZID=America/Chicago:20261219T193000
-SUMMARY:Dungeons & Dragons
-DESCRIPTION:one-shot campaigns with available characters or character sheet
- s to make your own. ages 18+\n\nhttps://finneylibrary.org/event/dungeons-d
- ragons/2026-12-19/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/dungeons-dragons/2026-12-19/
-END:VEVENT
-BEGIN:VEVENT
 UID:event-holiday-movie-mania-11-2026-12-20-202612201400@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261220T140000
