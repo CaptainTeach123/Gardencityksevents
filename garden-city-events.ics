@@ -25,32 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event-holiday-movie-mania-11-2026-12-22-202612221400@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261222T140000
-DTEND;TZID=America/Chicago:20261222T160000
-SUMMARY:Holiday Movie Mania
-DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
- ttps://finneylibrary.org/event/holiday-movie-mania-11/2026-12-22/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/holiday-movie-mania-11/2026-12-22/
-END:VEVENT
-BEGIN:VEVENT
-UID:upcoming-events-canvas-paint-dec-22-2026-202612221800@gardencityksevent
- s
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261222T180000
-DTEND;TZID=America/Chicago:20261222T200000
-SUMMARY:Canvas+Paint - Dec 22nd
-DESCRIPTION:https://gardencityarts.org/upcoming-events/canvas-paint-dec-22-
- 2026
-LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
-GEO:37.96716;-100.87369
-URL:https://gardencityarts.org/upcoming-events/canvas-paint-dec-22-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:event-holiday-movie-mania-11-2026-12-23-202612231400@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261223T140000
