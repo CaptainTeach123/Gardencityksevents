@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:event-holiday-movie-mania-11-2026-12-27-202612271400@gardencityksevents
-DTSTAMP:20261009T153939Z
-DTSTART;TZID=America/Chicago:20261227T140000
-DTEND;TZID=America/Chicago:20261227T160000
-SUMMARY:Holiday Movie Mania
-DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
- ttps://finneylibrary.org/event/holiday-movie-mania-11/2026-12-27/
-LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
- 67846
-GEO:37.97057;-100.86578
-URL:https://finneylibrary.org/event/holiday-movie-mania-11/2026-12-27/
-END:VEVENT
-BEGIN:VEVENT
 UID:event-holiday-movie-mania-11-2026-12-28-202612281400@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20261228T140000
@@ -88,6 +75,19 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/drop-by-jan-2nd
 END:VEVENT
 BEGIN:VEVENT
+UID:event-sunday-fun-day-2-2027-01-03-202701031430@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270103T143000
+DTEND;TZID=America/Chicago:20270103T163000
+SUMMARY:Sunday Fun Day
+DESCRIPTION:laid-back gathering with crafts\, activities\, and plenty of fu
+ n\n\nhttps://finneylibrary.org/event/sunday-fun-day-2/2027-01-03/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/sunday-fun-day-2/2027-01-03/
+END:VEVENT
+BEGIN:VEVENT
 UID:events-2027-winter-break-campus-closed-html-202701032359@gardencityksev
  ents
 DTSTAMP:20261009T153939Z
@@ -99,6 +99,181 @@ DESCRIPTION:Start time only\; the end time was not published.\n\nhttps://ww
 LOCATION:Garden City Community College\, 801 Campus Dr\, Garden City\, KS
 GEO:37.97008;-100.84966
 URL:https://www.gcccks.edu/events/2027/winter-break-campus-closed.html
+END:VEVENT
+BEGIN:VEVENT
+UID:event-you-and-me-sensory-2-2027-01-05-202701051000@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270105T100000
+DTEND;TZID=America/Chicago:20270105T103000
+SUMMARY:You and Me Sensory
+DESCRIPTION:hands-on\, sensory-based play for little learners\n\nhttps://fi
+ nneylibrary.org/event/you-and-me-sensory-2/2027-01-05/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-movie-mania-10-2027-01-05-202701051630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270105T163000
+DTEND;TZID=America/Chicago:20270105T183000
+SUMMARY:Movie Mania
+DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
+ ttps://finneylibrary.org/event/movie-mania-10/2027-01-05/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/movie-mania-10/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-adult-craft-night-2027-01-05-202701051830@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270105T183000
+DTEND;TZID=America/Chicago:20270105T193000
+SUMMARY:Adult Craft Night
+DESCRIPTION:A different craft will be provided each month\, or you can brin
+ g your own project from home. Age 18+\n\nhttps://finneylibrary.org/event/a
+ dult-craft-night/2027-01-05/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/adult-craft-night/2027-01-05/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-06-202701061030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270106T103000
+DTEND;TZID=America/Chicago:20270106T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-06/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-club-read-2-2027-01-06-202701061300@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270106T130000
+DTEND;TZID=America/Chicago:20270106T140000
+SUMMARY:Club Read
+DESCRIPTION:A read aloud book club\n\nhttps://finneylibrary.org/event/club-
+ read-2/2027-01-06/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/club-read-2/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-pokemon-club-2-2027-01-06-202701061630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270106T163000
+DTEND;TZID=America/Chicago:20270106T170000
+SUMMARY:Pokémon Club
+DESCRIPTION:Pokémon Club is for casual fans and avid fanatics of the games
+ \, cards\, and show! From crafts\, activities based around the theme\, wat
+ ch parties\, and gaming days\, the Pokémon club has something to offer ev
+ ery fan!\n\nhttps://finneylibrary.org/event/pokemon-club-2/2027-01-06/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/pokemon-club-2/2027-01-06/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-07-202701071030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270107T103000
+DTEND;TZID=America/Chicago:20270107T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-07/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-drawn-together-2027-01-07-202701071630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270107T163000
+DTEND;TZID=America/Chicago:20270107T170000
+SUMMARY:Drawn Together
+DESCRIPTION:Learn the process for making art and the different forms it tak
+ es.\n\nhttps://finneylibrary.org/event/drawn-together/2027-01-07/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/drawn-together/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-genealogy-night-2027-01-07-202701071800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270107T180000
+DTEND;TZID=America/Chicago:20270107T190000
+SUMMARY:Genealogy Night
+DESCRIPTION:Learn how to find your ancestors and map your family tree. Ages
+  18+\n\nhttps://finneylibrary.org/event/genealogy-night/2027-01-07/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/genealogy-night/2027-01-07/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-22-2027-01-08-202701081030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270108T103000
+DTEND;TZID=America/Chicago:20270108T110000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-22/2027-01-08/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-22/2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-21-2027-01-08-202701081400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270108T140000
+DTEND;TZID=America/Chicago:20270108T143000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-21/2027-01-08/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-21/2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-game-night-10-2027-01-08-202701081630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270108T163000
+DTEND;TZID=America/Chicago:20270108T173000
+SUMMARY:Game Night
+DESCRIPTION:drop in and play with any of our board\, video\, or card games\
+ n\nhttps://finneylibrary.org/event/game-night-10/2027-01-08/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/game-night-10/2027-01-08/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-library-master-2027-01-08-202701081800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270108T180000
+DTEND;TZID=America/Chicago:20270108T190000
+SUMMARY:Library Master
+DESCRIPTION:Complete tasks\, earn points & climb the leaderboard for your c
+ hance to become the ultimate Library Master!\n\nhttps://finneylibrary.org/
+ event/library-master/2027-01-08/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/library-master/2027-01-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-writers-meetup-jan-9th-202701091000@gardencityksevents
@@ -113,6 +288,73 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/writers-meetup-jan-9th
 END:VEVENT
 BEGIN:VEVENT
+UID:event-kitchen-fun-junior-2027-01-09-202701091230@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270109T123000
+DTEND;TZID=America/Chicago:20270109T133000
+SUMMARY:Kitchen Fun Junior
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-junior/2027-0
+ 1-09/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-junior/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-kitchen-fun-2-2027-01-09-202701091400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270109T140000
+DTEND;TZID=America/Chicago:20270109T150000
+SUMMARY:Kitchen Fun
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-2/2027-01-09/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-2/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-dungeons-dragons-2027-01-09-202701091630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270109T163000
+DTEND;TZID=America/Chicago:20270109T193000
+SUMMARY:Dungeons & Dragons
+DESCRIPTION:one-shot campaigns with available characters or character sheet
+ s to make your own. ages 18+\n\nhttps://finneylibrary.org/event/dungeons-d
+ ragons/2027-01-09/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/dungeons-dragons/2027-01-09/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-sunday-fun-day-2-2027-01-10-202701101430@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270110T143000
+DTEND;TZID=America/Chicago:20270110T163000
+SUMMARY:Sunday Fun Day
+DESCRIPTION:laid-back gathering with crafts\, activities\, and plenty of fu
+ n\n\nhttps://finneylibrary.org/event/sunday-fun-day-2/2027-01-10/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/sunday-fun-day-2/2027-01-10/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-you-and-me-sensory-2-2027-01-12-202701121000@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270112T100000
+DTEND;TZID=America/Chicago:20270112T103000
+SUMMARY:You and Me Sensory
+DESCRIPTION:hands-on\, sensory-based play for little learners\n\nhttps://fi
+ nneylibrary.org/event/you-and-me-sensory-2/2027-01-12/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-creative-crew-jan-12-202701121600@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270112T160000
@@ -122,6 +364,59 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/creative-crew-jan-12
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/creative-crew-jan-12
+END:VEVENT
+BEGIN:VEVENT
+UID:event-movie-mania-10-2027-01-12-202701121630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270112T163000
+DTEND;TZID=America/Chicago:20270112T183000
+SUMMARY:Movie Mania
+DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
+ ttps://finneylibrary.org/event/movie-mania-10/2027-01-12/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/movie-mania-10/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-adult-craft-night-2027-01-12-202701121830@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270112T183000
+DTEND;TZID=America/Chicago:20270112T193000
+SUMMARY:Adult Craft Night
+DESCRIPTION:A different craft will be provided each month\, or you can brin
+ g your own project from home. Age 18+\n\nhttps://finneylibrary.org/event/a
+ dult-craft-night/2027-01-12/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/adult-craft-night/2027-01-12/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-13-202701131030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270113T103000
+DTEND;TZID=America/Chicago:20270113T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-13/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-club-read-2-2027-01-13-202701131300@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270113T130000
+DTEND;TZID=America/Chicago:20270113T140000
+SUMMARY:Club Read
+DESCRIPTION:A read aloud book club\n\nhttps://finneylibrary.org/event/club-
+ read-2/2027-01-13/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/club-read-2/2027-01-13/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-studios-squad-jan-13-202701131600@gardencityksevents
@@ -135,6 +430,21 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/studios-squad-jan-13
 END:VEVENT
 BEGIN:VEVENT
+UID:event-pokemon-club-2-2027-01-13-202701131630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270113T163000
+DTEND;TZID=America/Chicago:20270113T170000
+SUMMARY:Pokémon Club
+DESCRIPTION:Pokémon Club is for casual fans and avid fanatics of the games
+ \, cards\, and show! From crafts\, activities based around the theme\, wat
+ ch parties\, and gaming days\, the Pokémon club has something to offer ev
+ ery fan!\n\nhttps://finneylibrary.org/event/pokemon-club-2/2027-01-13/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/pokemon-club-2/2027-01-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-art-sprouts-jan-14th-202701140930@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270114T093000
@@ -144,6 +454,32 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/art-sprouts-jan-14th
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/art-sprouts-jan-14th
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-14-202701141030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270114T103000
+DTEND;TZID=America/Chicago:20270114T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-14/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-drawn-together-2027-01-14-202701141630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270114T163000
+DTEND;TZID=America/Chicago:20270114T170000
+SUMMARY:Drawn Together
+DESCRIPTION:Learn the process for making art and the different forms it tak
+ es.\n\nhttps://finneylibrary.org/event/drawn-together/2027-01-14/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/drawn-together/2027-01-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-canvas-paint-jan-14-2027-202701141800@gardencityksevent
@@ -159,6 +495,50 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/canvas-paint-jan-14-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:event-dungeons-dragons-junior-trial-run-2027-01-14-202701141800@gardenc
+ ityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270114T180000
+DTEND;TZID=America/Chicago:20270114T190000
+SUMMARY:Dungeons & Dragons Junior
+DESCRIPTION:A trial run for a program that offers basic and beginner guidan
+ ce for the popular role-playing game. ages 6-17\n\nhttps://finneylibrary.o
+ rg/event/dungeons-dragons-junior-trial-run/2027-01-14/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/dungeons-dragons-junior-trial-run/2027-
+ 01-14/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-22-2027-01-15-202701151030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270115T103000
+DTEND;TZID=America/Chicago:20270115T110000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-22/2027-01-15/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-22/2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-21-2027-01-15-202701151400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270115T140000
+DTEND;TZID=America/Chicago:20270115T143000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-21/2027-01-15/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-21/2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-maker-meetup-jan-15-202701151545@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270115T154500
@@ -168,6 +548,33 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/maker-meetup-jan-15
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/maker-meetup-jan-15
+END:VEVENT
+BEGIN:VEVENT
+UID:event-game-night-10-2027-01-15-202701151630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270115T163000
+DTEND;TZID=America/Chicago:20270115T173000
+SUMMARY:Game Night
+DESCRIPTION:drop in and play with any of our board\, video\, or card games\
+ n\nhttps://finneylibrary.org/event/game-night-10/2027-01-15/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/game-night-10/2027-01-15/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-library-master-2027-01-15-202701151800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270115T180000
+DTEND;TZID=America/Chicago:20270115T190000
+SUMMARY:Library Master
+DESCRIPTION:Complete tasks\, earn points & climb the leaderboard for your c
+ hance to become the ultimate Library Master!\n\nhttps://finneylibrary.org/
+ event/library-master/2027-01-15/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/library-master/2027-01-15/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-open-studio-jan-2027-202701151800@gardencityksevents
@@ -192,6 +599,20 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/drop-by-jan-16th
 END:VEVENT
 BEGIN:VEVENT
+UID:event-kitchen-fun-junior-2027-01-16-202701161230@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270116T123000
+DTEND;TZID=America/Chicago:20270116T133000
+SUMMARY:Kitchen Fun Junior
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-junior/2027-0
+ 1-16/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-junior/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-watercolor-jan-16th-202701161300@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270116T130000
@@ -201,6 +622,59 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/watercolor-jan-16th
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/watercolor-jan-16th
+END:VEVENT
+BEGIN:VEVENT
+UID:event-kitchen-fun-2-2027-01-16-202701161400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270116T140000
+DTEND;TZID=America/Chicago:20270116T150000
+SUMMARY:Kitchen Fun
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-2/2027-01-16/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-2/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-dungeons-dragons-2027-01-16-202701161630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270116T163000
+DTEND;TZID=America/Chicago:20270116T193000
+SUMMARY:Dungeons & Dragons
+DESCRIPTION:one-shot campaigns with available characters or character sheet
+ s to make your own. ages 18+\n\nhttps://finneylibrary.org/event/dungeons-d
+ ragons/2027-01-16/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/dungeons-dragons/2027-01-16/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-sunday-fun-day-2-2027-01-17-202701171430@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270117T143000
+DTEND;TZID=America/Chicago:20270117T163000
+SUMMARY:Sunday Fun Day
+DESCRIPTION:laid-back gathering with crafts\, activities\, and plenty of fu
+ n\n\nhttps://finneylibrary.org/event/sunday-fun-day-2/2027-01-17/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/sunday-fun-day-2/2027-01-17/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-you-and-me-sensory-2-2027-01-19-202701191000@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270119T100000
+DTEND;TZID=America/Chicago:20270119T103000
+SUMMARY:You and Me Sensory
+DESCRIPTION:hands-on\, sensory-based play for little learners\n\nhttps://fi
+ nneylibrary.org/event/you-and-me-sensory-2/2027-01-19/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-creative-crew-jan-19-202701191600@gardencityksevents
@@ -214,6 +688,19 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/creative-crew-jan-19
 END:VEVENT
 BEGIN:VEVENT
+UID:event-movie-mania-10-2027-01-19-202701191630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270119T163000
+DTEND;TZID=America/Chicago:20270119T183000
+SUMMARY:Movie Mania
+DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
+ ttps://finneylibrary.org/event/movie-mania-10/2027-01-19/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/movie-mania-10/2027-01-19/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-mini-cp-jan-2026-202701191800@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270119T180000
@@ -225,6 +712,46 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/mini-cp-jan-2026
 END:VEVENT
 BEGIN:VEVENT
+UID:event-adult-craft-night-2027-01-19-202701191830@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270119T183000
+DTEND;TZID=America/Chicago:20270119T193000
+SUMMARY:Adult Craft Night
+DESCRIPTION:A different craft will be provided each month\, or you can brin
+ g your own project from home. Age 18+\n\nhttps://finneylibrary.org/event/a
+ dult-craft-night/2027-01-19/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/adult-craft-night/2027-01-19/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-20-202701201030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270120T103000
+DTEND;TZID=America/Chicago:20270120T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-20/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-20/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-club-read-2-2027-01-20-202701201300@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270120T130000
+DTEND;TZID=America/Chicago:20270120T140000
+SUMMARY:Club Read
+DESCRIPTION:A read aloud book club\n\nhttps://finneylibrary.org/event/club-
+ read-2/2027-01-20/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/club-read-2/2027-01-20/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-studios-squad-jan-20-202701201600@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270120T160000
@@ -234,6 +761,21 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/studios-squad-jan-20
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/studios-squad-jan-20
+END:VEVENT
+BEGIN:VEVENT
+UID:event-pokemon-club-2-2027-01-20-202701201630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270120T163000
+DTEND;TZID=America/Chicago:20270120T170000
+SUMMARY:Pokémon Club
+DESCRIPTION:Pokémon Club is for casual fans and avid fanatics of the games
+ \, cards\, and show! From crafts\, activities based around the theme\, wat
+ ch parties\, and gaming days\, the Pokémon club has something to offer ev
+ ery fan!\n\nhttps://finneylibrary.org/event/pokemon-club-2/2027-01-20/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/pokemon-club-2/2027-01-20/
 END:VEVENT
 BEGIN:VEVENT
 UID:events-2027-mlk-day-speaker-carlotta-walls-lanier-html-202701201930@gar
@@ -250,6 +792,88 @@ URL:https://www.gcccks.edu/events/2027/mlk-day-speaker-carlotta-walls-lanie
  r.html
 END:VEVENT
 BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-21-202701211030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270121T103000
+DTEND;TZID=America/Chicago:20270121T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-21/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-drawn-together-2027-01-21-202701211630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270121T163000
+DTEND;TZID=America/Chicago:20270121T170000
+SUMMARY:Drawn Together
+DESCRIPTION:Learn the process for making art and the different forms it tak
+ es.\n\nhttps://finneylibrary.org/event/drawn-together/2027-01-21/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/drawn-together/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-genealogy-night-2027-01-21-202701211800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270121T180000
+DTEND;TZID=America/Chicago:20270121T190000
+SUMMARY:Genealogy Night
+DESCRIPTION:Learn how to find your ancestors and map your family tree. Ages
+  18+\n\nhttps://finneylibrary.org/event/genealogy-night/2027-01-21/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/genealogy-night/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-t-a-l-c-8-2027-01-21-202701211800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270121T180000
+DTEND;TZID=America/Chicago:20270121T190000
+SUMMARY:T.A.L.C
+DESCRIPTION:This is a teen group of volunteers that help the library with a
+ ny and all aspects of Library Programming. This group meets the 4th Thursd
+ ay of every month at 6pm. Ages 10-17! Contact the library for more details
+ \n\nhttps://finneylibrary.org/event/t-a-l-c-8/2027-01-21/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/t-a-l-c-8/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-22-2027-01-22-202701221030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270122T103000
+DTEND;TZID=America/Chicago:20270122T110000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-22/2027-01-22/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-22/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-21-2027-01-22-202701221400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270122T140000
+DTEND;TZID=America/Chicago:20270122T143000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-21/2027-01-22/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-21/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-maker-meetup-jan-22-202701221545@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270122T154500
@@ -261,6 +885,33 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/maker-meetup-jan-22
 END:VEVENT
 BEGIN:VEVENT
+UID:event-game-night-10-2027-01-22-202701221630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270122T163000
+DTEND;TZID=America/Chicago:20270122T173000
+SUMMARY:Game Night
+DESCRIPTION:drop in and play with any of our board\, video\, or card games\
+ n\nhttps://finneylibrary.org/event/game-night-10/2027-01-22/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/game-night-10/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-library-master-2027-01-22-202701221800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270122T180000
+DTEND;TZID=America/Chicago:20270122T190000
+SUMMARY:Library Master
+DESCRIPTION:Complete tasks\, earn points & climb the leaderboard for your c
+ hance to become the ultimate Library Master!\n\nhttps://finneylibrary.org/
+ event/library-master/2027-01-22/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/library-master/2027-01-22/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-blushing-jan-22nd-202701221900@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270122T190000
@@ -270,6 +921,20 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/blushing-jan-22nd
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/blushing-jan-22nd
+END:VEVENT
+BEGIN:VEVENT
+UID:event-kitchen-fun-junior-2027-01-23-202701231230@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270123T123000
+DTEND;TZID=America/Chicago:20270123T133000
+SUMMARY:Kitchen Fun Junior
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-junior/2027-0
+ 1-23/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-junior/2027-01-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-postcards-after-dark-2027-202701231300@gardencitykseven
@@ -285,6 +950,72 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/postcards-after-dark-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:event-kitchen-fun-2-2027-01-23-202701231400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270123T140000
+DTEND;TZID=America/Chicago:20270123T150000
+SUMMARY:Kitchen Fun
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-2/2027-01-23/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-2/2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-dungeons-dragons-2027-01-23-202701231630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270123T163000
+DTEND;TZID=America/Chicago:20270123T193000
+SUMMARY:Dungeons & Dragons
+DESCRIPTION:one-shot campaigns with available characters or character sheet
+ s to make your own. ages 18+\n\nhttps://finneylibrary.org/event/dungeons-d
+ ragons/2027-01-23/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/dungeons-dragons/2027-01-23/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-sunday-fun-day-2-2027-01-24-202701241430@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270124T143000
+DTEND;TZID=America/Chicago:20270124T163000
+SUMMARY:Sunday Fun Day
+DESCRIPTION:laid-back gathering with crafts\, activities\, and plenty of fu
+ n\n\nhttps://finneylibrary.org/event/sunday-fun-day-2/2027-01-24/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/sunday-fun-day-2/2027-01-24/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-library-board-meeting-2027-01-25-202701250800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270125T080000
+DTEND;TZID=America/Chicago:20270125T170000
+SUMMARY:Library Board Meeting
+DESCRIPTION:https://finneylibrary.org/event/library-board-meeting/2027-01-2
+ 5/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/library-board-meeting/2027-01-25/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-you-and-me-sensory-2-2027-01-26-202701261000@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270126T100000
+DTEND;TZID=America/Chicago:20270126T103000
+SUMMARY:You and Me Sensory
+DESCRIPTION:hands-on\, sensory-based play for little learners\n\nhttps://fi
+ nneylibrary.org/event/you-and-me-sensory-2/2027-01-26/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-26/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-creative-crew-jan-26-202701261600@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270126T160000
@@ -296,6 +1027,59 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/creative-crew-jan-26
 END:VEVENT
 BEGIN:VEVENT
+UID:event-movie-mania-10-2027-01-26-202701261630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270126T163000
+DTEND;TZID=America/Chicago:20270126T183000
+SUMMARY:Movie Mania
+DESCRIPTION:family-friendly movies with the first bag of popcorn on us\n\nh
+ ttps://finneylibrary.org/event/movie-mania-10/2027-01-26/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/movie-mania-10/2027-01-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-adult-craft-night-2027-01-26-202701261830@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270126T183000
+DTEND;TZID=America/Chicago:20270126T193000
+SUMMARY:Adult Craft Night
+DESCRIPTION:A different craft will be provided each month\, or you can brin
+ g your own project from home. Age 18+\n\nhttps://finneylibrary.org/event/a
+ dult-craft-night/2027-01-26/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/adult-craft-night/2027-01-26/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-27-202701271030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270127T103000
+DTEND;TZID=America/Chicago:20270127T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-27/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-club-read-2-2027-01-27-202701271300@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270127T130000
+DTEND;TZID=America/Chicago:20270127T140000
+SUMMARY:Club Read
+DESCRIPTION:A read aloud book club\n\nhttps://finneylibrary.org/event/club-
+ read-2/2027-01-27/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/club-read-2/2027-01-27/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-studios-squad-jan-27-202701271600@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270127T160000
@@ -305,6 +1089,47 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/studios-squad-jan-27
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/studios-squad-jan-27
+END:VEVENT
+BEGIN:VEVENT
+UID:event-pokemon-club-2-2027-01-27-202701271630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270127T163000
+DTEND;TZID=America/Chicago:20270127T170000
+SUMMARY:Pokémon Club
+DESCRIPTION:Pokémon Club is for casual fans and avid fanatics of the games
+ \, cards\, and show! From crafts\, activities based around the theme\, wat
+ ch parties\, and gaming days\, the Pokémon club has something to offer ev
+ ery fan!\n\nhttps://finneylibrary.org/event/pokemon-club-2/2027-01-27/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/pokemon-club-2/2027-01-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-tiny-tots-2-2027-01-28-202701281030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270128T103000
+DTEND;TZID=America/Chicago:20270128T110000
+SUMMARY:Tiny Tots
+DESCRIPTION:short\, interactive storytime for infants and caregivers For ag
+ es 0-2\n\nhttps://finneylibrary.org/event/tiny-tots-2/2027-01-28/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/tiny-tots-2/2027-01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-drawn-together-2027-01-28-202701281630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270128T163000
+DTEND;TZID=America/Chicago:20270128T170000
+SUMMARY:Drawn Together
+DESCRIPTION:Learn the process for making art and the different forms it tak
+ es.\n\nhttps://finneylibrary.org/event/drawn-together/2027-01-28/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/drawn-together/2027-01-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-canvas-paint-jan-28-2027-202701281800@gardencityksevent
@@ -320,6 +1145,50 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/canvas-paint-jan-28-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:event-dungeons-dragons-junior-trial-run-2027-01-28-202701281800@gardenc
+ ityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270128T180000
+DTEND;TZID=America/Chicago:20270128T190000
+SUMMARY:Dungeons & Dragons Junior
+DESCRIPTION:A trial run for a program that offers basic and beginner guidan
+ ce for the popular role-playing game. ages 6-17\n\nhttps://finneylibrary.o
+ rg/event/dungeons-dragons-junior-trial-run/2027-01-28/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/dungeons-dragons-junior-trial-run/2027-
+ 01-28/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-22-2027-01-29-202701291030@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270129T103000
+DTEND;TZID=America/Chicago:20270129T110000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-22/2027-01-29/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-22/2027-01-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-wee-readers-21-2027-01-29-202701291400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270129T140000
+DTEND;TZID=America/Chicago:20270129T143000
+SUMMARY:Wee Readers
+DESCRIPTION:themed storytime with crafts and activities\, now with morning 
+ and afternoon programs on Friday ***Craft/Activity recommended for ages 3-
+ 5\n\nhttps://finneylibrary.org/event/wee-readers-21/2027-01-29/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/wee-readers-21/2027-01-29/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-maker-meetup-jan-29-202701291545@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270129T154500
@@ -329,6 +1198,33 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/maker-meetup-jan-29
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/maker-meetup-jan-29
+END:VEVENT
+BEGIN:VEVENT
+UID:event-game-night-10-2027-01-29-202701291630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270129T163000
+DTEND;TZID=America/Chicago:20270129T173000
+SUMMARY:Game Night
+DESCRIPTION:drop in and play with any of our board\, video\, or card games\
+ n\nhttps://finneylibrary.org/event/game-night-10/2027-01-29/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/game-night-10/2027-01-29/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-library-master-2027-01-29-202701291800@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270129T180000
+DTEND;TZID=America/Chicago:20270129T190000
+SUMMARY:Library Master
+DESCRIPTION:Complete tasks\, earn points & climb the leaderboard for your c
+ hance to become the ultimate Library Master!\n\nhttps://finneylibrary.org/
+ event/library-master/2027-01-29/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/library-master/2027-01-29/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-beaded-bracelet-202701291900@gardencityksevents
@@ -342,6 +1238,20 @@ GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/beaded-bracelet
 END:VEVENT
 BEGIN:VEVENT
+UID:event-kitchen-fun-junior-2027-01-30-202701301230@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270130T123000
+DTEND;TZID=America/Chicago:20270130T133000
+SUMMARY:Kitchen Fun Junior
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-junior/2027-0
+ 1-30/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-junior/2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
 UID:upcoming-events-carved-kansas-202701301330@gardencityksevents
 DTSTAMP:20261009T153939Z
 DTSTART;TZID=America/Chicago:20270130T133000
@@ -351,6 +1261,46 @@ DESCRIPTION:https://gardencityarts.org/upcoming-events/carved-kansas
 LOCATION:Garden City Arts\, 318 N Main St\, Garden City\, KS 67846
 GEO:37.96716;-100.87369
 URL:https://gardencityarts.org/upcoming-events/carved-kansas
+END:VEVENT
+BEGIN:VEVENT
+UID:event-kitchen-fun-2-2027-01-30-202701301400@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270130T140000
+DTEND;TZID=America/Chicago:20270130T150000
+SUMMARY:Kitchen Fun
+DESCRIPTION:beginner-friendly cooking focused on basic skills and fun but s
+ imple recipes\n\nhttps://finneylibrary.org/event/kitchen-fun-2/2027-01-30/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/kitchen-fun-2/2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-dungeons-dragons-2027-01-30-202701301630@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270130T163000
+DTEND;TZID=America/Chicago:20270130T193000
+SUMMARY:Dungeons & Dragons
+DESCRIPTION:one-shot campaigns with available characters or character sheet
+ s to make your own. ages 18+\n\nhttps://finneylibrary.org/event/dungeons-d
+ ragons/2027-01-30/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/dungeons-dragons/2027-01-30/
+END:VEVENT
+BEGIN:VEVENT
+UID:event-sunday-fun-day-2-2027-01-31-202701311430@gardencityksevents
+DTSTAMP:20261009T153939Z
+DTSTART;TZID=America/Chicago:20270131T143000
+DTEND;TZID=America/Chicago:20270131T163000
+SUMMARY:Sunday Fun Day
+DESCRIPTION:laid-back gathering with crafts\, activities\, and plenty of fu
+ n\n\nhttps://finneylibrary.org/event/sunday-fun-day-2/2027-01-31/
+LOCATION:Finney County Public Library\, 605 E Walnut St\, Garden City\, KS 
+ 67846
+GEO:37.97057;-100.86578
+URL:https://finneylibrary.org/event/sunday-fun-day-2/2027-01-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:upcoming-events-creative-crew-feb-2-202702021600@gardencityksevents

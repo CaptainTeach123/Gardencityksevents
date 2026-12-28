@@ -4,7 +4,7 @@
    "name": "Finney County Public Library",
    "url": "https://finneylibrary.org/events/",
    "ok": true,
-   "count": 4
+   "count": 74
   },
   "gca": {
    "name": "Garden City Arts",
@@ -20,18 +20,6 @@
   }
  },
  "events": [
-  {
-   "source": "library",
-   "title": "Holiday Movie Mania",
-   "desc": "family-friendly movies with the first bag of popcorn on us",
-   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
-   "start": "2026-12-27T14:00",
-   "end": "2026-12-27T16:00",
-   "url": "https://finneylibrary.org/event/holiday-movie-mania-11/2026-12-27/",
-   "tags": [
-    "Family Event"
-   ]
-  },
   {
    "source": "library",
    "title": "Holiday Movie Mania",
@@ -87,6 +75,18 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Sunday Fun Day",
+   "desc": "laid-back gathering with crafts, activities, and plenty of fun",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-03T14:30",
+   "end": "2027-01-03T16:30",
+   "url": "https://finneylibrary.org/event/sunday-fun-day-2/2027-01-03/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
    "source": "gccc",
    "title": "Winter Break | Campus Closed 12/19/26-1/3/27",
    "desc": "",
@@ -96,6 +96,162 @@
    "start": "2027-01-03T23:59",
    "end": "2027-01-04T01:59",
    "open": true
+  },
+  {
+   "source": "library",
+   "title": "You and Me Sensory",
+   "desc": "hands-on, sensory-based play for little learners",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-05T10:00",
+   "end": "2027-01-05T10:30",
+   "url": "https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-05/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Movie Mania",
+   "desc": "family-friendly movies with the first bag of popcorn on us",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-05T16:30",
+   "end": "2027-01-05T18:30",
+   "url": "https://finneylibrary.org/event/movie-mania-10/2027-01-05/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Adult Craft Night",
+   "desc": "A different craft will be provided each month, or you can bring your own project from home. Age 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-05T18:30",
+   "end": "2027-01-05T19:30",
+   "url": "https://finneylibrary.org/event/adult-craft-night/2027-01-05/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-06T10:30",
+   "end": "2027-01-06T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-06/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Club Read",
+   "desc": "A read aloud book club",
+   "location": "Kansas Room, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-06T13:00",
+   "end": "2027-01-06T14:00",
+   "url": "https://finneylibrary.org/event/club-read-2/2027-01-06/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Pokémon Club",
+   "desc": "Pokémon Club is for casual fans and avid fanatics of the games, cards, and show! From crafts, activities based around the theme, watch parties, and gaming days, the Pokémon club has something to offer every fan!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-06T16:30",
+   "end": "2027-01-06T17:00",
+   "url": "https://finneylibrary.org/event/pokemon-club-2/2027-01-06/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-07T10:30",
+   "end": "2027-01-07T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-07/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Drawn Together",
+   "desc": "Learn the process for making art and the different forms it takes.",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-07T16:30",
+   "end": "2027-01-07T17:00",
+   "url": "https://finneylibrary.org/event/drawn-together/2027-01-07/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Genealogy Night",
+   "desc": "Learn how to find your ancestors and map your family tree. Ages 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-07T18:00",
+   "end": "2027-01-07T19:00",
+   "url": "https://finneylibrary.org/event/genealogy-night/2027-01-07/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-08T10:30",
+   "end": "2027-01-08T11:00",
+   "url": "https://finneylibrary.org/event/wee-readers-22/2027-01-08/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-08T14:00",
+   "end": "2027-01-08T14:30",
+   "url": "https://finneylibrary.org/event/wee-readers-21/2027-01-08/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Game Night",
+   "desc": "drop in and play with any of our board, video, or card games",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-08T16:30",
+   "end": "2027-01-08T17:30",
+   "url": "https://finneylibrary.org/event/game-night-10/2027-01-08/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Library Master",
+   "desc": "Complete tasks, earn points & climb the leaderboard for your chance to become the ultimate Library Master!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-08T18:00",
+   "end": "2027-01-08T19:00",
+   "url": "https://finneylibrary.org/event/library-master/2027-01-08/",
+   "tags": [
+    "Tweens/Teens"
+   ]
   },
   {
    "source": "gca",
@@ -118,6 +274,66 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Kitchen Fun Junior",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-09T12:30",
+   "end": "2027-01-09T13:30",
+   "url": "https://finneylibrary.org/event/kitchen-fun-junior/2027-01-09/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Kitchen Fun",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-09T14:00",
+   "end": "2027-01-09T15:00",
+   "url": "https://finneylibrary.org/event/kitchen-fun-2/2027-01-09/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Dungeons & Dragons",
+   "desc": "one-shot campaigns with available characters or character sheets to make your own. ages 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-09T16:30",
+   "end": "2027-01-09T19:30",
+   "url": "https://finneylibrary.org/event/dungeons-dragons/2027-01-09/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Sunday Fun Day",
+   "desc": "laid-back gathering with crafts, activities, and plenty of fun",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-10T14:30",
+   "end": "2027-01-10T16:30",
+   "url": "https://finneylibrary.org/event/sunday-fun-day-2/2027-01-10/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "You and Me Sensory",
+   "desc": "hands-on, sensory-based play for little learners",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-12T10:00",
+   "end": "2027-01-12T10:30",
+   "url": "https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-12/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Creative Crew: Grades K-2nd",
    "desc": "",
@@ -132,6 +348,54 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Movie Mania",
+   "desc": "family-friendly movies with the first bag of popcorn on us",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-12T16:30",
+   "end": "2027-01-12T18:30",
+   "url": "https://finneylibrary.org/event/movie-mania-10/2027-01-12/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Adult Craft Night",
+   "desc": "A different craft will be provided each month, or you can bring your own project from home. Age 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-12T18:30",
+   "end": "2027-01-12T19:30",
+   "url": "https://finneylibrary.org/event/adult-craft-night/2027-01-12/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-13T10:30",
+   "end": "2027-01-13T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-13/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Club Read",
+   "desc": "A read aloud book club",
+   "location": "Kansas Room, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-13T13:00",
+   "end": "2027-01-13T14:00",
+   "url": "https://finneylibrary.org/event/club-read-2/2027-01-13/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Studio Squad: Grades 3rd - 5th",
    "desc": "",
@@ -143,6 +407,18 @@
     "after school program",
     "kids",
     "fun"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Pokémon Club",
+   "desc": "Pokémon Club is for casual fans and avid fanatics of the games, cards, and show! From crafts, activities based around the theme, watch parties, and gaming days, the Pokémon club has something to offer every fan!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-13T16:30",
+   "end": "2027-01-13T17:00",
+   "url": "https://finneylibrary.org/event/pokemon-club-2/2027-01-13/",
+   "tags": [
+    "Children"
    ]
   },
   {
@@ -165,6 +441,30 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-14T10:30",
+   "end": "2027-01-14T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-14/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Drawn Together",
+   "desc": "Learn the process for making art and the different forms it takes.",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-14T16:30",
+   "end": "2027-01-14T17:00",
+   "url": "https://finneylibrary.org/event/drawn-together/2027-01-14/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Canvas+Paint - Jan 14th",
    "desc": "",
@@ -182,6 +482,42 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Dungeons & Dragons Junior",
+   "desc": "A trial run for a program that offers basic and beginner guidance for the popular role-playing game. ages 6-17",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-14T18:00",
+   "end": "2027-01-14T19:00",
+   "url": "https://finneylibrary.org/event/dungeons-dragons-junior-trial-run/2027-01-14/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-15T10:30",
+   "end": "2027-01-15T11:00",
+   "url": "https://finneylibrary.org/event/wee-readers-22/2027-01-15/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-15T14:00",
+   "end": "2027-01-15T14:30",
+   "url": "https://finneylibrary.org/event/wee-readers-21/2027-01-15/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Maker Meetup: Grades 6th - 8th",
    "desc": "",
@@ -193,6 +529,30 @@
     "after school program",
     "kids",
     "fun"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Game Night",
+   "desc": "drop in and play with any of our board, video, or card games",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-15T16:30",
+   "end": "2027-01-15T17:30",
+   "url": "https://finneylibrary.org/event/game-night-10/2027-01-15/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Library Master",
+   "desc": "Complete tasks, earn points & climb the leaderboard for your chance to become the ultimate Library Master!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-15T18:00",
+   "end": "2027-01-15T19:00",
+   "url": "https://finneylibrary.org/event/library-master/2027-01-15/",
+   "tags": [
+    "Tweens/Teens"
    ]
   },
   {
@@ -233,6 +593,18 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Kitchen Fun Junior",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-16T12:30",
+   "end": "2027-01-16T13:30",
+   "url": "https://finneylibrary.org/event/kitchen-fun-junior/2027-01-16/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Watercolor Workshop - Jan 16th",
    "desc": "",
@@ -249,6 +621,54 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Kitchen Fun",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-16T14:00",
+   "end": "2027-01-16T15:00",
+   "url": "https://finneylibrary.org/event/kitchen-fun-2/2027-01-16/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Dungeons & Dragons",
+   "desc": "one-shot campaigns with available characters or character sheets to make your own. ages 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-16T16:30",
+   "end": "2027-01-16T19:30",
+   "url": "https://finneylibrary.org/event/dungeons-dragons/2027-01-16/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Sunday Fun Day",
+   "desc": "laid-back gathering with crafts, activities, and plenty of fun",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-17T14:30",
+   "end": "2027-01-17T16:30",
+   "url": "https://finneylibrary.org/event/sunday-fun-day-2/2027-01-17/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "You and Me Sensory",
+   "desc": "hands-on, sensory-based play for little learners",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-19T10:00",
+   "end": "2027-01-19T10:30",
+   "url": "https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-19/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Creative Crew: Grades K-2nd",
    "desc": "",
@@ -260,6 +680,18 @@
     "after school program",
     "kids",
     "fun"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Movie Mania",
+   "desc": "family-friendly movies with the first bag of popcorn on us",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-19T16:30",
+   "end": "2027-01-19T18:30",
+   "url": "https://finneylibrary.org/event/movie-mania-10/2027-01-19/",
+   "tags": [
+    "Family Event"
    ]
   },
   {
@@ -280,6 +712,42 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Adult Craft Night",
+   "desc": "A different craft will be provided each month, or you can bring your own project from home. Age 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-19T18:30",
+   "end": "2027-01-19T19:30",
+   "url": "https://finneylibrary.org/event/adult-craft-night/2027-01-19/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-20T10:30",
+   "end": "2027-01-20T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-20/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Club Read",
+   "desc": "A read aloud book club",
+   "location": "Kansas Room, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-20T13:00",
+   "end": "2027-01-20T14:00",
+   "url": "https://finneylibrary.org/event/club-read-2/2027-01-20/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Studio Squad: Grades 3rd - 5th",
    "desc": "",
@@ -294,6 +762,18 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Pokémon Club",
+   "desc": "Pokémon Club is for casual fans and avid fanatics of the games, cards, and show! From crafts, activities based around the theme, watch parties, and gaming days, the Pokémon club has something to offer every fan!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-20T16:30",
+   "end": "2027-01-20T17:00",
+   "url": "https://finneylibrary.org/event/pokemon-club-2/2027-01-20/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
    "source": "gccc",
    "title": "MLK Day Speaker | Carlotta Walls LaNier",
    "desc": "",
@@ -303,6 +783,78 @@
    "start": "2027-01-20T19:30",
    "end": "2027-01-20T21:30",
    "open": true
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-21T10:30",
+   "end": "2027-01-21T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-21/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Drawn Together",
+   "desc": "Learn the process for making art and the different forms it takes.",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-21T16:30",
+   "end": "2027-01-21T17:00",
+   "url": "https://finneylibrary.org/event/drawn-together/2027-01-21/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Genealogy Night",
+   "desc": "Learn how to find your ancestors and map your family tree. Ages 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T19:00",
+   "url": "https://finneylibrary.org/event/genealogy-night/2027-01-21/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "T.A.L.C",
+   "desc": "This is a teen group of volunteers that help the library with any and all aspects of Library Programming. This group meets the 4th Thursday of every month at 6pm. Ages 10-17! Contact the library for more details",
+   "location": "Finnup/Hutchison Rooms, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-21T18:00",
+   "end": "2027-01-21T19:00",
+   "url": "https://finneylibrary.org/event/t-a-l-c-8/2027-01-21/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-22T10:30",
+   "end": "2027-01-22T11:00",
+   "url": "https://finneylibrary.org/event/wee-readers-22/2027-01-22/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-22T14:00",
+   "end": "2027-01-22T14:30",
+   "url": "https://finneylibrary.org/event/wee-readers-21/2027-01-22/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
   },
   {
    "source": "gca",
@@ -319,6 +871,30 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Game Night",
+   "desc": "drop in and play with any of our board, video, or card games",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-22T16:30",
+   "end": "2027-01-22T17:30",
+   "url": "https://finneylibrary.org/event/game-night-10/2027-01-22/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Library Master",
+   "desc": "Complete tasks, earn points & climb the leaderboard for your chance to become the ultimate Library Master!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-22T18:00",
+   "end": "2027-01-22T19:00",
+   "url": "https://finneylibrary.org/event/library-master/2027-01-22/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Blushing Artiste - Jan 22nd",
    "desc": "",
@@ -332,6 +908,18 @@
     "adult class",
     "paint",
     "girls night out"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Kitchen Fun Junior",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-23T12:30",
+   "end": "2027-01-23T13:30",
+   "url": "https://finneylibrary.org/event/kitchen-fun-junior/2027-01-23/",
+   "tags": [
+    "Children"
    ]
   },
   {
@@ -352,6 +940,66 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Kitchen Fun",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-23T14:00",
+   "end": "2027-01-23T15:00",
+   "url": "https://finneylibrary.org/event/kitchen-fun-2/2027-01-23/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Dungeons & Dragons",
+   "desc": "one-shot campaigns with available characters or character sheets to make your own. ages 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-23T16:30",
+   "end": "2027-01-23T19:30",
+   "url": "https://finneylibrary.org/event/dungeons-dragons/2027-01-23/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Sunday Fun Day",
+   "desc": "laid-back gathering with crafts, activities, and plenty of fun",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-24T14:30",
+   "end": "2027-01-24T16:30",
+   "url": "https://finneylibrary.org/event/sunday-fun-day-2/2027-01-24/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Library Board Meeting",
+   "desc": "",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-25T08:00",
+   "end": "2027-01-25T17:00",
+   "url": "https://finneylibrary.org/event/library-board-meeting/2027-01-25/",
+   "tags": [
+    "Board Meeting"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "You and Me Sensory",
+   "desc": "hands-on, sensory-based play for little learners",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-26T10:00",
+   "end": "2027-01-26T10:30",
+   "url": "https://finneylibrary.org/event/you-and-me-sensory-2/2027-01-26/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Creative Crew: Grades K-2nd",
    "desc": "",
@@ -366,6 +1014,54 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Movie Mania",
+   "desc": "family-friendly movies with the first bag of popcorn on us",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-26T16:30",
+   "end": "2027-01-26T18:30",
+   "url": "https://finneylibrary.org/event/movie-mania-10/2027-01-26/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Adult Craft Night",
+   "desc": "A different craft will be provided each month, or you can bring your own project from home. Age 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-26T18:30",
+   "end": "2027-01-26T19:30",
+   "url": "https://finneylibrary.org/event/adult-craft-night/2027-01-26/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-27T10:30",
+   "end": "2027-01-27T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-27/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Club Read",
+   "desc": "A read aloud book club",
+   "location": "Kansas Room, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-27T13:00",
+   "end": "2027-01-27T14:00",
+   "url": "https://finneylibrary.org/event/club-read-2/2027-01-27/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Studio Squad: Grades 3rd - 5th",
    "desc": "",
@@ -377,6 +1073,42 @@
     "after school program",
     "kids",
     "fun"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Pokémon Club",
+   "desc": "Pokémon Club is for casual fans and avid fanatics of the games, cards, and show! From crafts, activities based around the theme, watch parties, and gaming days, the Pokémon club has something to offer every fan!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-27T16:30",
+   "end": "2027-01-27T17:00",
+   "url": "https://finneylibrary.org/event/pokemon-club-2/2027-01-27/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Tiny Tots",
+   "desc": "short, interactive storytime for infants and caregivers For ages 0-2",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-28T10:30",
+   "end": "2027-01-28T11:00",
+   "url": "https://finneylibrary.org/event/tiny-tots-2/2027-01-28/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Drawn Together",
+   "desc": "Learn the process for making art and the different forms it takes.",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-28T16:30",
+   "end": "2027-01-28T17:00",
+   "url": "https://finneylibrary.org/event/drawn-together/2027-01-28/",
+   "tags": [
+    "Children"
    ]
   },
   {
@@ -397,6 +1129,42 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Dungeons & Dragons Junior",
+   "desc": "A trial run for a program that offers basic and beginner guidance for the popular role-playing game. ages 6-17",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-28T18:00",
+   "end": "2027-01-28T19:00",
+   "url": "https://finneylibrary.org/event/dungeons-dragons-junior-trial-run/2027-01-28/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-29T10:30",
+   "end": "2027-01-29T11:00",
+   "url": "https://finneylibrary.org/event/wee-readers-22/2027-01-29/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Wee Readers",
+   "desc": "themed storytime with crafts and activities, now with morning and afternoon programs on Friday ***Craft/Activity recommended for ages 3-5",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-29T14:00",
+   "end": "2027-01-29T14:30",
+   "url": "https://finneylibrary.org/event/wee-readers-21/2027-01-29/",
+   "tags": [
+    "Babies/Toddlers"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Maker Meetup: Grades 6th - 8th",
    "desc": "",
@@ -408,6 +1176,30 @@
     "after school program",
     "kids",
     "fun"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Game Night",
+   "desc": "drop in and play with any of our board, video, or card games",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-29T16:30",
+   "end": "2027-01-29T17:30",
+   "url": "https://finneylibrary.org/event/game-night-10/2027-01-29/",
+   "tags": [
+    "Family Event"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Library Master",
+   "desc": "Complete tasks, earn points & climb the leaderboard for your chance to become the ultimate Library Master!",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-29T18:00",
+   "end": "2027-01-29T19:00",
+   "url": "https://finneylibrary.org/event/library-master/2027-01-29/",
+   "tags": [
+    "Tweens/Teens"
    ]
   },
   {
@@ -428,6 +1220,18 @@
    ]
   },
   {
+   "source": "library",
+   "title": "Kitchen Fun Junior",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-30T12:30",
+   "end": "2027-01-30T13:30",
+   "url": "https://finneylibrary.org/event/kitchen-fun-junior/2027-01-30/",
+   "tags": [
+    "Children"
+   ]
+  },
+  {
    "source": "gca",
    "title": "Carved in Kansas: Block Printing",
    "desc": "",
@@ -442,6 +1246,42 @@
     "adult class",
     "paint",
     "family class"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Kitchen Fun",
+   "desc": "beginner-friendly cooking focused on basic skills and fun but simple recipes",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-30T14:00",
+   "end": "2027-01-30T15:00",
+   "url": "https://finneylibrary.org/event/kitchen-fun-2/2027-01-30/",
+   "tags": [
+    "Tweens/Teens"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Dungeons & Dragons",
+   "desc": "one-shot campaigns with available characters or character sheets to make your own. ages 18+",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-30T16:30",
+   "end": "2027-01-30T19:30",
+   "url": "https://finneylibrary.org/event/dungeons-dragons/2027-01-30/",
+   "tags": [
+    "Adult"
+   ]
+  },
+  {
+   "source": "library",
+   "title": "Sunday Fun Day",
+   "desc": "laid-back gathering with crafts, activities, and plenty of fun",
+   "location": "Finney County Public Library, 605 E. Walnut Street, Garden City, KS",
+   "start": "2027-01-31T14:30",
+   "end": "2027-01-31T16:30",
+   "url": "https://finneylibrary.org/event/sunday-fun-day-2/2027-01-31/",
+   "tags": [
+    "Family Event"
    ]
   },
   {
